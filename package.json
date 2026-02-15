@@ -1,0 +1,48 @@
+{
+  "name": "@whoisxavier/display-ads-recorder",
+  "version": "1.0.0",
+  "description": "CLI tool by x-code.studio to record display ads and output to video and animated gif formats",
+  "bin": {
+    "display-ads-recorder": "./cli/displayAdsRecorder.js"
+  },
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "display advertising",
+    "banners",
+    "automation",
+    "puppeteer",
+    "ffmpeg"
+  ],
+  "author": "Xavier Diez <hello@whoisxavier.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/xaviergdiez/display-ads-recorder/issues"
+  },
+  "homepage": "https://github.com/xaviergdiez/display-ads-recorder#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xaviergdiez/display-ads-recorder.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "chalk": "^4.1.2",
+    "cli-progress": "^3.11.2",
+    "commander": "^9.3.0",
+    "express": "^4.18.2",
+    "ffmpeg.js": "^4.2.9003",
+    "fluent-ffmpeg": "^2.1.2",
+    "fs-extra": "^10.1.0",
+    "glob": "^8.0.3",
+    "inquirer": "^8.2.4",
+    "node-html-parser": "^5.3.3",
+    "puppeteer": "24.6.1",
+    "sharp": "^0.30.7",
+    "tmp": "^0.2.1"
+  }
+}
